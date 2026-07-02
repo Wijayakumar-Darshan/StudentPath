@@ -211,10 +211,6 @@ def login_screen():
                     st.error("Invalid username or password.")
         st.markdown('</div>', unsafe_allow_html=True)
 
-        with st.expander("Demo credentials"):
-            st.write("**Admin** — username: `admin`, password: `admin123`")
-            st.write("**Teacher** — username: `teacher`, password: `teacher123`")
-            st.caption("Please change these after first login (Admin > Manage Users not included in this demo; edit directly in DB).")
 
 
 # ---------------------------------------------------------------------------
